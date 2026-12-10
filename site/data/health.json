@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-09 19:15 UTC",
+ "generated_at": "2026-12-10 21:08 UTC",
  "overall": "warning",
  "aborted": "",
  "counts": {
+  "positions": 13,
+  "mentors": 17998,
+  "funding": 23,
+  "grants": 22832
+ },
+ "previous_counts": {
   "positions": 13,
   "mentors": 17994,
   "funding": 23,
   "grants": 22822
  },
- "previous_counts": {
-  "positions": 13,
-  "mentors": 18007,
-  "funding": 23,
-  "grants": 22838
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3371,
-   "last_ok": "2026-12-09",
+   "count": 3375,
+   "last_ok": "2026-12-10",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 18741,
-   "last_ok": "2026-12-09",
+   "count": 18747,
+   "last_ok": "2026-12-10",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
    "status": "ok",
    "count": 710,
-   "last_ok": "2026-12-09",
+   "last_ok": "2026-12-10",
    "note": "114 search terms"
   },
   "Australian Research Council": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2026-12-09",
+   "last_ok": "2026-12-10",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -51,9 +51,9 @@
   },
   "OpenAlex": {
    "status": "ok",
-   "count": 3004,
-   "last_ok": "2026-12-09",
-   "note": "93 new lookups today (65 matched); 3004 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "count": 3008,
+   "last_ok": "2026-12-10",
+   "note": "93 new lookups today (66 matched); 3008 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [],
@@ -87,12 +87,6 @@
    "name": "Clarendon Scholarships",
    "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
    "reason": "official page unreachable 3+ days: GET https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/"
-  },
-  {
-   "id": "daad-doctoral",
-   "name": "DAAD Research Grants – Doctoral Programmes in Germany",
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57135739",
-   "reason": "official page unreachable 3+ days: GET https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-d"
   },
   {
    "id": "eiffel-excellence",
@@ -147,6 +141,12 @@
    "name": "US program guide: Harvard University – PhD in Biostatistics",
    "url": "https://gsas.harvard.edu/programs-of-study/all/biostatistics",
    "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/programs-of-study/all/biostatistics -> HTTP 403"
+  },
+  {
+   "id": "usp-harvard-health-policy",
+   "name": "US program guide: Harvard University – PhD in Health Policy",
+   "url": "https://gsas.harvard.edu/program/health-policy",
+   "reason": "deadline has passed: roll over to the next round"
   }
  ]
 }
