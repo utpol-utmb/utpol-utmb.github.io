@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-11 22:16 UTC",
+ "generated_at": "2026-12-12 21:00 UTC",
  "overall": "warning",
  "aborted": "",
  "counts": {
   "positions": 13,
-  "mentors": 17998,
+  "mentors": 17996,
   "funding": 23,
-  "grants": 22827
+  "grants": 22825
  },
  "previous_counts": {
   "positions": 13,
   "mentors": 17998,
   "funding": 23,
-  "grants": 22832
+  "grants": 22827
  },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3370,
-   "last_ok": "2026-12-11",
+   "count": 3368,
+   "last_ok": "2026-12-12",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
    "count": 18747,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
    "status": "ok",
    "count": 710,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "note": "114 search terms"
   },
   "Australian Research Council": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -52,8 +52,8 @@
   "OpenAlex": {
    "status": "ok",
    "count": 3005,
-   "last_ok": "2026-12-11",
-   "note": "93 new lookups today (67 matched); 3005 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "last_ok": "2026-12-12",
+   "note": "92 new lookups today (72 matched); 3005 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [],
@@ -87,12 +87,6 @@
    "name": "Clarendon Scholarships",
    "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
    "reason": "official page unreachable 3+ days: GET https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/"
-  },
-  {
-   "id": "eiffel-excellence",
-   "name": "France Excellence Eiffel Scholarship",
-   "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
-   "reason": "official page changed (dates or amounts may have changed)"
   },
   {
    "id": "chinese-government-scholarship",
@@ -147,6 +141,12 @@
    "name": "US program guide: Harvard University – PhD in Health Policy",
    "url": "https://gsas.harvard.edu/program/health-policy",
    "reason": "deadline has passed: roll over to the next round"
+  },
+  {
+   "id": "usp-harvard-health-policy",
+   "name": "US program guide: Harvard University – PhD in Health Policy",
+   "url": "https://gsas.harvard.edu/program/health-policy",
+   "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/program/health-policy -> HTTP 403"
   }
  ]
 }
