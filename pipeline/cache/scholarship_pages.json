@@ -1,11 +1,11 @@
 {
 "australia-awards": {
 "checked": "2026-10-29",
-"fails": 46,
+"fails": 47,
 "hash": "8f7db88a5b430f70"
 },
 "australia-rtp": {
-"fails": 72
+"fails": 73
 },
 "canada-cgrs-doctoral": {
 "checked": "2026-12-16",
@@ -18,10 +18,10 @@
 "hash": "d9331c694d658d77"
 },
 "chinese-government-scholarship": {
-"fails": 72
+"fails": 73
 },
 "clarendon": {
-"fails": 72
+"fails": 73
 },
 "commonwealth-masters": {
 "checked": "2026-12-16",
@@ -35,13 +35,13 @@
 },
 "daad-doctoral": {
 "checked": "2026-12-12",
-"fails": 3,
+"fails": 4,
 "hash": "e28ed35797387e7d"
 },
 "eiffel-excellence": {
 "checked": "2026-12-16",
 "fails": 0,
-"hash": "c318c6340ea7d3f3"
+"hash": "c08ebd176dfd3d60"
 },
 "erasmus-mundus-emjm": {
 "checked": "2026-12-16",
@@ -155,57 +155,57 @@
 },
 "usp-harvard-bbs": {
 "checked": "2026-11-20",
-"fails": 24,
+"fails": 25,
 "hash": "7db59ff6f08d997f"
 },
 "usp-harvard-biostat": {
 "checked": "2026-11-20",
-"fails": 24,
+"fails": 25,
 "hash": "b91b639773698c71"
 },
 "usp-harvard-bsph": {
 "checked": "2026-11-20",
-"fails": 24,
+"fails": 25,
 "hash": "82ff02b9c23e376d"
 },
 "usp-harvard-econ": {
 "checked": "2026-11-20",
-"fails": 24,
+"fails": 25,
 "hash": "7f9a1a3f3e0a5d12"
 },
 "usp-harvard-edu": {
 "checked": "2026-11-20",
-"fails": 24,
+"fails": 25,
 "hash": "f5c9ce1fcacfc92b"
 },
 "usp-harvard-health-policy": {
 "checked": "2026-11-20",
-"fails": 24,
+"fails": 25,
 "hash": "a66ee2d5bc3bea88"
 },
 "usp-harvard-phs": {
 "checked": "2026-11-20",
-"fails": 24,
+"fails": 25,
 "hash": "c00f8a76df0f1a42"
 },
 "usp-harvard-physics": {
 "checked": "2026-11-20",
-"fails": 24,
+"fails": 25,
 "hash": "399066512797ea95"
 },
 "usp-harvard-psych": {
 "checked": "2026-11-20",
-"fails": 24,
+"fails": 25,
 "hash": "c873a1de320aa874"
 },
 "usp-harvard-soc": {
 "checked": "2026-11-20",
-"fails": 24,
+"fails": 25,
 "hash": "200039aab595540c"
 },
 "usp-mit-biology": {
 "checked": "2026-12-16",
-"fails": 0,
+"fails": 1,
 "hash": "bd471985a232e029"
 },
 "usp-mit-econ": {
@@ -215,17 +215,17 @@
 },
 "usp-mit-eecs": {
 "checked": "2026-12-16",
-"fails": 0,
+"fails": 1,
 "hash": "0199ca5293255379"
 },
 "usp-mit-meche": {
 "checked": "2026-12-16",
-"fails": 0,
+"fails": 1,
 "hash": "ec0799ca1f2af22c"
 },
 "usp-mit-physics": {
 "checked": "2026-12-16",
-"fails": 0,
+"fails": 1,
 "hash": "15b1e85ed80204b0"
 },
 "usp-stanford-biosciences": {

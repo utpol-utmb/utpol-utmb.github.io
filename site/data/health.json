@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-16 01:33 UTC",
+ "generated_at": "2026-12-16 16:15 UTC",
  "overall": "warning",
  "aborted": "",
  "counts": {
+  "positions": 11,
+  "mentors": 17991,
+  "funding": 23,
+  "grants": 22843
+ },
+ "previous_counts": {
   "positions": 11,
   "mentors": 17988,
   "funding": 23,
   "grants": 22840
  },
- "previous_counts": {
-  "positions": 13,
-  "mentors": 17993,
-  "funding": 23,
-  "grants": 22845
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3372,
+   "count": 3370,
    "last_ok": "2026-12-16",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 18758,
+   "count": 18763,
    "last_ok": "2026-12-16",
    "note": "62 search terms"
   },
@@ -51,9 +51,9 @@
   },
   "OpenAlex": {
    "status": "ok",
-   "count": 2994,
+   "count": 3000,
    "last_ok": "2026-12-16",
-   "note": "92 new lookups today (74 matched); 2994 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "note": "85 new lookups today (68 matched); 3000 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [],
