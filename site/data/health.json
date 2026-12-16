@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-14 22:57 UTC",
+ "generated_at": "2026-12-16 01:33 UTC",
  "overall": "warning",
  "aborted": "",
  "counts": {
+  "positions": 11,
+  "mentors": 17988,
+  "funding": 23,
+  "grants": 22840
+ },
+ "previous_counts": {
   "positions": 13,
   "mentors": 17993,
   "funding": 23,
   "grants": 22845
  },
- "previous_counts": {
-  "positions": 13,
-  "mentors": 17981,
-  "funding": 23,
-  "grants": 22828
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3375,
-   "last_ok": "2026-12-14",
+   "count": 3372,
+   "last_ok": "2026-12-16",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 18764,
-   "last_ok": "2026-12-14",
+   "count": 18758,
+   "last_ok": "2026-12-16",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
    "status": "ok",
-   "count": 706,
-   "last_ok": "2026-12-14",
+   "count": 710,
+   "last_ok": "2026-12-16",
    "note": "114 search terms"
   },
   "Australian Research Council": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-16",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -52,8 +52,8 @@
   "OpenAlex": {
    "status": "ok",
    "count": 2994,
-   "last_ok": "2026-12-14",
-   "note": "93 new lookups today (66 matched); 2994 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "last_ok": "2026-12-16",
+   "note": "92 new lookups today (74 matched); 2994 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [],
@@ -89,6 +89,12 @@
    "reason": "official page unreachable 3+ days: GET https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/"
   },
   {
+   "id": "daad-doctoral",
+   "name": "DAAD Research Grants – Doctoral Programmes in Germany",
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57135739",
+   "reason": "official page unreachable 3+ days: GET https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-d"
+  },
+  {
    "id": "eiffel-excellence",
    "name": "France Excellence Eiffel Scholarship",
    "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
@@ -117,12 +123,6 @@
    "name": "Canada Graduate Research Scholarship – Doctoral (CGRS-D)",
    "url": "https://sshrc-crsh.canada.ca/en/funding/opportunities/canada-graduate-research-scholarships/doctoral-program.aspx",
    "reason": "deadline has passed: roll over to the next round"
-  },
-  {
-   "id": "stipendium-hungaricum",
-   "name": "Stipendium Hungaricum",
-   "url": "https://stipendiumhungaricum.hu/apply/",
-   "reason": "official page changed (dates or amounts may have changed)"
   },
   {
    "id": "usp-harvard-phs",
