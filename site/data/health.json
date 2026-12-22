@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-21 13:18 UTC",
+ "generated_at": "2026-12-22 12:53 UTC",
  "overall": "error",
  "aborted": "",
  "counts": {
+  "positions": 10,
+  "mentors": 17999,
+  "funding": 23,
+  "grants": 22849
+ },
+ "previous_counts": {
   "positions": 10,
   "mentors": 18009,
   "funding": 23,
   "grants": 22859
  },
- "previous_counts": {
-  "positions": 10,
-  "mentors": 17993,
-  "funding": 23,
-  "grants": 22846
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3371,
-   "last_ok": "2026-12-21",
+   "count": 3360,
+   "last_ok": "2026-12-22",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 18778,
-   "last_ok": "2026-12-21",
+   "count": 18779,
+   "last_ok": "2026-12-22",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-22",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -51,13 +51,13 @@
   },
   "OpenAlex": {
    "status": "ok",
-   "count": 3022,
-   "last_ok": "2026-12-21",
-   "note": "94 new lookups today (61 matched); 3022 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "count": 3027,
+   "last_ok": "2026-12-22",
+   "note": "93 new lookups today (64 matched); 3027 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [
-  "UKRI Gateway to Research: failed (3 day(s) in a row), showing last good copy from 2026-12-18 — returned 0 records"
+  "UKRI Gateway to Research: failed (4 day(s) in a row), showing last good copy from 2026-12-18 — returned 0 records"
  ],
  "scholarships_to_review": [
   {
@@ -94,12 +94,6 @@
    "id": "daad-doctoral",
    "name": "DAAD Research Grants – Doctoral Programmes in Germany",
    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57135739",
-   "reason": "official page unreachable 3+ days: GET https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-d"
-  },
-  {
-   "id": "eiffel-excellence",
-   "name": "France Excellence Eiffel Scholarship",
-   "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
    "reason": "official page changed (dates or amounts may have changed)"
   },
   {
@@ -149,6 +143,12 @@
    "name": "US program guide: Harvard University – PhD in Biostatistics",
    "url": "https://gsas.harvard.edu/programs-of-study/all/biostatistics",
    "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/programs-of-study/all/biostatistics -> HTTP 403"
+  },
+  {
+   "id": "usp-harvard-health-policy",
+   "name": "US program guide: Harvard University – PhD in Health Policy",
+   "url": "https://gsas.harvard.edu/program/health-policy",
+   "reason": "deadline has passed: roll over to the next round"
   }
  ]
 }
