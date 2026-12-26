@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-25 12:32 UTC",
+ "generated_at": "2026-12-26 11:56 UTC",
  "overall": "error",
  "aborted": "",
  "counts": {
+  "positions": 10,
+  "mentors": 17992,
+  "funding": 23,
+  "grants": 22845
+ },
+ "previous_counts": {
   "positions": 10,
   "mentors": 18008,
   "funding": 23,
   "grants": 22860
  },
- "previous_counts": {
-  "positions": 10,
-  "mentors": 17974,
-  "funding": 23,
-  "grants": 22831
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3374,
-   "last_ok": "2026-12-25",
+   "count": 3356,
+   "last_ok": "2026-12-26",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 18776,
-   "last_ok": "2026-12-25",
+   "count": 18779,
+   "last_ok": "2026-12-26",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -51,13 +51,13 @@
   },
   "OpenAlex": {
    "status": "ok",
-   "count": 3019,
-   "last_ok": "2026-12-25",
-   "note": "82 new lookups today (57 matched); 3019 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "count": 3014,
+   "last_ok": "2026-12-26",
+   "note": "42 new lookups today (31 matched); 3014 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [
-  "UKRI Gateway to Research: failed (7 day(s) in a row), showing last good copy from 2026-12-18 — returned 0 records"
+  "UKRI Gateway to Research: failed (8 day(s) in a row), showing last good copy from 2026-12-18 — returned 0 records"
  ],
  "scholarships_to_review": [
   {
@@ -115,6 +115,12 @@
    "reason": "deadline has passed: roll over to the next round"
   },
   {
+   "id": "stipendium-hungaricum",
+   "name": "Stipendium Hungaricum",
+   "url": "https://stipendiumhungaricum.hu/apply/",
+   "reason": "official page unreachable 3+ days: time budget for this source used up"
+  },
+  {
    "id": "usp-harvard-phs",
    "name": "US program guide: Harvard University – PhD in Population Health Sciences",
    "url": "https://gsas.harvard.edu/program/population-health-sciences",
@@ -143,12 +149,6 @@
    "name": "US program guide: Harvard University – PhD in Health Policy",
    "url": "https://gsas.harvard.edu/program/health-policy",
    "reason": "deadline has passed: roll over to the next round"
-  },
-  {
-   "id": "usp-harvard-health-policy",
-   "name": "US program guide: Harvard University – PhD in Health Policy",
-   "url": "https://gsas.harvard.edu/program/health-policy",
-   "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/program/health-policy -> HTTP 403"
   }
  ]
 }
