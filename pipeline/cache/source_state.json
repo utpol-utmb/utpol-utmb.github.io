@@ -1,26 +1,26 @@
 {
  "Curated positions file": {
   "fail_streak": 0,
-  "last_ok": "2026-12-28",
+  "last_ok": "2026-12-29",
   "last_ok_count": 151
  },
  "NIH RePORTER": {
   "fail_streak": 0,
-  "last_ok": "2026-12-28",
-  "last_ok_count": 18776
+  "last_ok": "2026-12-29",
+  "last_ok_count": 15973
  },
  "NSF Award Search": {
   "fail_streak": 0,
-  "last_ok": "2026-12-28",
-  "last_ok_count": 3354
+  "last_ok": "2026-12-29",
+  "last_ok_count": 3341
  },
  "OpenAlex": {
   "fail_streak": 0,
-  "last_ok": "2026-12-28",
-  "last_ok_count": 3019
+  "last_ok": "2026-12-29",
+  "last_ok_count": 2563
  },
  "UKRI Gateway to Research": {
-  "fail_streak": 10,
+  "fail_streak": 11,
   "last_ok": "2026-12-18",
   "last_ok_count": 710
  }

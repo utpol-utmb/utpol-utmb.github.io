@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-28 14:33 UTC",
+ "generated_at": "2026-12-29 13:47 UTC",
  "overall": "error",
  "aborted": "",
  "counts": {
+  "positions": 10,
+  "mentors": 16037,
+  "funding": 23,
+  "grants": 20024
+ },
+ "previous_counts": {
   "positions": 10,
   "mentors": 17987,
   "funding": 23,
   "grants": 22840
  },
- "previous_counts": {
-  "positions": 10,
-  "mentors": 17983,
-  "funding": 23,
-  "grants": 22835
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3354,
-   "last_ok": "2026-12-28",
+   "count": 3341,
+   "last_ok": "2026-12-29",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 18776,
-   "last_ok": "2026-12-28",
+   "count": 15973,
+   "last_ok": "2026-12-29",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -51,13 +51,13 @@
   },
   "OpenAlex": {
    "status": "ok",
-   "count": 3019,
-   "last_ok": "2026-12-28",
-   "note": "22 new lookups today (13 matched); 3019 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "count": 2563,
+   "last_ok": "2026-12-29",
+   "note": "93 new lookups today (69 matched); 2563 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [
-  "UKRI Gateway to Research: failed (10 day(s) in a row), showing last good copy from 2026-12-18 — returned 0 records"
+  "UKRI Gateway to Research: failed (11 day(s) in a row), showing last good copy from 2026-12-18 — returned 0 records"
  ],
  "scholarships_to_review": [
   {
