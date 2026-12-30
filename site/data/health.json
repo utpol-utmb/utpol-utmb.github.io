@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-29 13:47 UTC",
+ "generated_at": "2026-12-30 13:03 UTC",
  "overall": "error",
  "aborted": "",
  "counts": {
+  "positions": 10,
+  "mentors": 16047,
+  "funding": 23,
+  "grants": 20043
+ },
+ "previous_counts": {
   "positions": 10,
   "mentors": 16037,
   "funding": 23,
   "grants": 20024
  },
- "previous_counts": {
-  "positions": 10,
-  "mentors": 17987,
-  "funding": 23,
-  "grants": 22840
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3341,
-   "last_ok": "2026-12-29",
+   "count": 3354,
+   "last_ok": "2026-12-30",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 15973,
-   "last_ok": "2026-12-29",
+   "count": 15979,
+   "last_ok": "2026-12-30",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -51,13 +51,13 @@
   },
   "OpenAlex": {
    "status": "ok",
-   "count": 2563,
-   "last_ok": "2026-12-29",
-   "note": "93 new lookups today (69 matched); 2563 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "count": 2591,
+   "last_ok": "2026-12-30",
+   "note": "93 new lookups today (67 matched); 2591 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [
-  "UKRI Gateway to Research: failed (11 day(s) in a row), showing last good copy from 2026-12-18 — returned 0 records"
+  "UKRI Gateway to Research: failed (12 day(s) in a row), showing last good copy from 2026-12-18 — returned 0 records"
  ],
  "scholarships_to_review": [
   {
@@ -89,6 +89,12 @@
    "name": "Clarendon Scholarships",
    "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
    "reason": "official page unreachable 3+ days: GET https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/"
+  },
+  {
+   "id": "daad-doctoral",
+   "name": "DAAD Research Grants – Doctoral Programmes in Germany",
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57135739",
+   "reason": "official page unreachable 3+ days: GET https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-d"
   },
   {
    "id": "eiffel-excellence",
@@ -124,7 +130,7 @@
    "id": "stipendium-hungaricum",
    "name": "Stipendium Hungaricum",
    "url": "https://stipendiumhungaricum.hu/apply/",
-   "reason": "official page unreachable 3+ days: time budget for this source used up"
+   "reason": "official page unreachable 3+ days: GET https://stipendiumhungaricum.hu/apply/ -> HTTP 404"
   },
   {
    "id": "usp-harvard-phs",
@@ -143,12 +149,6 @@
    "name": "US program guide: Harvard University – PhD in Biostatistics",
    "url": "https://gsas.harvard.edu/programs-of-study/all/biostatistics",
    "reason": "deadline has passed: roll over to the next round"
-  },
-  {
-   "id": "usp-harvard-biostat",
-   "name": "US program guide: Harvard University – PhD in Biostatistics",
-   "url": "https://gsas.harvard.edu/programs-of-study/all/biostatistics",
-   "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/programs-of-study/all/biostatistics -> HTTP 403"
   }
  ]
 }
