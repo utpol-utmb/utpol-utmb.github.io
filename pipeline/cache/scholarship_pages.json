@@ -1,310 +1,310 @@
 {
 "australia-awards": {
 "checked": "2026-10-29",
-"fails": 63,
+"fails": 64,
 "hash": "8f7db88a5b430f70"
 },
 "australia-rtp": {
-"fails": 89
+"fails": 90
 },
 "canada-cgrs-doctoral": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "4c4b54a08bf28d49"
 },
 "chevening": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "d9331c694d658d77"
 },
 "chinese-government-scholarship": {
-"fails": 89
+"fails": 90
 },
 "clarendon": {
-"fails": 89
+"fails": 90
 },
 "commonwealth-masters": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "3a93b0f1f468f475"
 },
 "commonwealth-phd": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "7f443a787a9e39cc"
 },
 "daad-doctoral": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "2c4ab436846c9cd2"
 },
 "eiffel-excellence": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "9d972b82273c3cc5"
 },
 "erasmus-mundus-emjm": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "5a07ffa147223813"
 },
 "fulbright-foreign-student": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "5d236c18695ddf46"
 },
 "gates-cambridge": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "ce96627d38565ab6"
 },
 "global-korea-scholarship": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "38c9570bd2385162"
 },
 "jj-wbgsp": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "dce8d1c6ab309fe1"
 },
 "manaaki-nz": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "0f6a33f6ac1ec294"
 },
 "mext-research": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "c2cf096ea542f9db"
 },
 "msca-doctoral-networks": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "28db1c52c18bcccb"
 },
 "rhodes": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "938d34bbf6dda9e9"
 },
 "si-global-professionals": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "fca0ac08af750c23"
 },
 "stipendium-hungaricum": {
 "checked": "2026-12-23",
-"fails": 9,
+"fails": 10,
 "hash": "3f3bc0f2feeada96"
 },
 "swiss-government-excellence": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "01b066a96a6cfd99"
 },
 "turkiye-burslari": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "697940e648a52d30"
 },
 "usp-berkeley-chem": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "dba6ddc6d88ec16f"
 },
 "usp-berkeley-econ": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "d733427d9c54a2e1"
 },
 "usp-berkeley-eecs": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "35cffa705fd619ab"
 },
 "usp-berkeley-soc": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "ff5c3ea86c3151c9"
 },
 "usp-caltech-chem": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
-"hash": "52a157c1a6da9927"
+"hash": "0fda12f047acff95"
 },
 "usp-cmu-csd": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
-"hash": "028396dbddd5ffbc"
+"hash": "0b769bfa8bc03f62"
 },
 "usp-cmu-ml": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "5d5f44bad1b277ac"
 },
 "usp-duke-nursing": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "5798f5ccbfa7c54f"
 },
 "usp-gatech-ece": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "3476184ed247ab59"
 },
 "usp-harvard-bbs": {
 "checked": "2026-11-20",
-"fails": 41,
+"fails": 42,
 "hash": "7db59ff6f08d997f"
 },
 "usp-harvard-biostat": {
 "checked": "2026-11-20",
-"fails": 41,
+"fails": 42,
 "hash": "b91b639773698c71"
 },
 "usp-harvard-bsph": {
 "checked": "2026-11-20",
-"fails": 41,
+"fails": 42,
 "hash": "82ff02b9c23e376d"
 },
 "usp-harvard-econ": {
 "checked": "2026-11-20",
-"fails": 41,
+"fails": 42,
 "hash": "7f9a1a3f3e0a5d12"
 },
 "usp-harvard-edu": {
 "checked": "2026-11-20",
-"fails": 41,
+"fails": 42,
 "hash": "f5c9ce1fcacfc92b"
 },
 "usp-harvard-health-policy": {
 "checked": "2026-11-20",
-"fails": 41,
+"fails": 42,
 "hash": "a66ee2d5bc3bea88"
 },
 "usp-harvard-phs": {
 "checked": "2026-11-20",
-"fails": 41,
+"fails": 42,
 "hash": "c00f8a76df0f1a42"
 },
 "usp-harvard-physics": {
 "checked": "2026-11-20",
-"fails": 41,
+"fails": 42,
 "hash": "399066512797ea95"
 },
 "usp-harvard-psych": {
 "checked": "2026-11-20",
-"fails": 41,
+"fails": 42,
 "hash": "c873a1de320aa874"
 },
 "usp-harvard-soc": {
 "checked": "2026-11-20",
-"fails": 41,
+"fails": 42,
 "hash": "200039aab595540c"
 },
 "usp-mit-biology": {
 "checked": "2026-12-16",
-"fails": 17,
+"fails": 18,
 "hash": "bd471985a232e029"
 },
 "usp-mit-econ": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
-"hash": "93c144d976ca71fd"
+"hash": "697f3d341a9b1b48"
 },
 "usp-mit-eecs": {
 "checked": "2026-12-16",
-"fails": 17,
+"fails": 18,
 "hash": "0199ca5293255379"
 },
 "usp-mit-meche": {
 "checked": "2026-12-16",
-"fails": 17,
+"fails": 18,
 "hash": "ec0799ca1f2af22c"
 },
 "usp-mit-physics": {
 "checked": "2026-12-16",
-"fails": 17,
+"fails": 18,
 "hash": "15b1e85ed80204b0"
 },
 "usp-stanford-biosciences": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "df638155cbb92834"
 },
 "usp-stanford-chem": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "c1328c950809aa02"
 },
 "usp-stanford-cs": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "43a18c3100926dad"
 },
 "usp-stanford-econ": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "e2efcd4c56c4e37c"
 },
 "usp-stanford-gse": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "697e31f326733132"
 },
 "usp-stanford-me": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "94b62b1a4e67b9e2"
 },
 "usp-stanford-psych": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "cff7443d78557d99"
 },
 "usp-ucla-psych": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "20e85e31bed72059"
 },
 "usp-ucsf-bms": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "d2d8ce933b1b9b62"
 },
 "usp-ucsf-nursing": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "e5a25af4cd475a2c"
 },
 "usp-ucsf-tetrad": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "1c12b484de895aad"
 },
 "usp-umich-psych": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "6585d34a0e011004"
 },
 "usp-uw-biostat": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "7579ff132ebd5748"
 },
 "usp-uw-cse": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
-"hash": "46418ad1522c3844"
+"hash": "1f6f231b7857b2de"
 },
 "usp-wharton-phd": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "9910d2a1faec37fd"
 },
 "usp-wisc-ads": {
-"checked": "2027-01-01",
+"checked": "2027-01-02",
 "fails": 0,
 "hash": "0d3763f0f5803983"
 }

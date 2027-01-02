@@ -1,30 +1,30 @@
 {
- "generated_at": "2027-01-01 13:53 UTC",
+ "generated_at": "2027-01-02 12:28 UTC",
  "overall": "error",
  "aborted": "",
  "counts": {
+  "positions": 6,
+  "mentors": 16002,
+  "funding": 23,
+  "grants": 19975
+ },
+ "previous_counts": {
   "positions": 6,
   "mentors": 15995,
   "funding": 23,
   "grants": 19967
  },
- "previous_counts": {
-  "positions": 9,
-  "mentors": 16052,
-  "funding": 23,
-  "grants": 20042
- },
  "sources": {
   "NSF Award Search": {
    "status": "ok",
-   "count": 3314,
-   "last_ok": "2027-01-01",
+   "count": 3319,
+   "last_ok": "2027-01-02",
    "note": "114 search terms"
   },
   "NIH RePORTER": {
    "status": "ok",
-   "count": 15943,
-   "last_ok": "2027-01-01",
+   "count": 15946,
+   "last_ok": "2027-01-02",
    "note": "62 search terms"
   },
   "UKRI Gateway to Research": {
@@ -41,7 +41,7 @@
   "Curated positions file": {
    "status": "ok",
    "count": 151,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "note": "hand-checked adverts in data/curated/positions.json"
   },
   "EURAXESS": {
@@ -51,13 +51,13 @@
   },
   "OpenAlex": {
    "status": "ok",
-   "count": 2592,
-   "last_ok": "2027-01-01",
-   "note": "93 new lookups today (66 matched); 2592 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
+   "count": 2606,
+   "last_ok": "2027-01-02",
+   "note": "93 new lookups today (67 matched); 2606 supervisors have profiles; daily allowance used up, the rest continue tomorrow; no API key (add secret OPENALEX_API_KEY for a higher allowance)"
   }
  },
  "warnings": [
-  "UKRI Gateway to Research: failed (14 day(s) in a row), showing last good copy from 2026-12-18 — returned 0 records"
+  "UKRI Gateway to Research: failed (15 day(s) in a row), showing last good copy from 2026-12-18 — returned 0 records"
  ],
  "scholarships_to_review": [
   {
@@ -85,28 +85,10 @@
    "reason": "deadline has passed: roll over to the next round"
   },
   {
-   "id": "gates-cambridge",
-   "name": "Gates Cambridge Scholarship",
-   "url": "https://www.gatescambridge.org/apply/timeline/",
-   "reason": "official page changed (dates or amounts may have changed)"
-  },
-  {
-   "id": "rhodes",
-   "name": "Rhodes Scholarship",
-   "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
-   "reason": "official page changed (dates or amounts may have changed)"
-  },
-  {
    "id": "clarendon",
    "name": "Clarendon Scholarships",
    "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
    "reason": "official page unreachable 3+ days: GET https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/"
-  },
-  {
-   "id": "eiffel-excellence",
-   "name": "France Excellence Eiffel Scholarship",
-   "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
-   "reason": "official page changed (dates or amounts may have changed)"
   },
   {
    "id": "chinese-government-scholarship",
@@ -139,15 +121,33 @@
    "reason": "official page unreachable 3+ days: GET https://stipendiumhungaricum.hu/apply/ failed: HTTPSConnectionPool(host='sti"
   },
   {
-   "id": "turkiye-burslari",
-   "name": "Türkiye Scholarships (Türkiye Bursları)",
-   "url": "https://www.turkiyeburslari.gov.tr/calendar",
-   "reason": "official page changed (dates or amounts may have changed)"
+   "id": "usp-harvard-phs",
+   "name": "US program guide: Harvard University – PhD in Population Health Sciences",
+   "url": "https://gsas.harvard.edu/program/population-health-sciences",
+   "reason": "deadline has passed: roll over to the next round"
   },
   {
    "id": "usp-harvard-phs",
    "name": "US program guide: Harvard University – PhD in Population Health Sciences",
    "url": "https://gsas.harvard.edu/program/population-health-sciences",
+   "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/program/population-health-sciences -> HTTP 403"
+  },
+  {
+   "id": "usp-harvard-biostat",
+   "name": "US program guide: Harvard University – PhD in Biostatistics",
+   "url": "https://gsas.harvard.edu/programs-of-study/all/biostatistics",
+   "reason": "deadline has passed: roll over to the next round"
+  },
+  {
+   "id": "usp-harvard-biostat",
+   "name": "US program guide: Harvard University – PhD in Biostatistics",
+   "url": "https://gsas.harvard.edu/programs-of-study/all/biostatistics",
+   "reason": "official page unreachable 3+ days: GET https://gsas.harvard.edu/programs-of-study/all/biostatistics -> HTTP 403"
+  },
+  {
+   "id": "usp-harvard-health-policy",
+   "name": "US program guide: Harvard University – PhD in Health Policy",
+   "url": "https://gsas.harvard.edu/program/health-policy",
    "reason": "deadline has passed: roll over to the next round"
   }
  ]
